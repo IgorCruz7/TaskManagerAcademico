@@ -118,7 +118,7 @@ fun TaskManagerScreen() {
                         IconButton(
                             onClick = { tasks.removeAt(index) }
                         ) {
-                            Text("✕")
+                            Text("X")
                         }
                     }
                 }
